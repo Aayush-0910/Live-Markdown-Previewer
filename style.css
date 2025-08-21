@@ -1,0 +1,138 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #1a1a1d;
+    color: #c5c6c7;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.input-panel, .output-panel {
+    width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex; /* Changed for header */
+    flex-direction: column; /* Changed for header */
+}
+
+/* ==== NEW: PANEL HEADER STYLES ==== */
+.panel-header {
+    background-color: #2c2c34;
+    padding: 0.75rem 2rem;
+    font-family: 'Roboto Mono', monospace;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #4b5263;
+}
+
+#copy-html-btn {
+    background-color: #61dafb;
+    color: #1a1a1d;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+#copy-html-btn:hover {
+    background-color: #88eaff;
+}
+
+.notification {
+    opacity: 0;
+    transition: opacity 0.5s;
+    color: #03dac6;
+}
+
+.notification.show {
+    opacity: 1;
+}
+
+
+/* Input Panel Styling */
+#markdown-input {
+    width: 100%;
+    height: 100%; /* Changed */
+    border: none;
+    background-color: #1a1a1d; /* Changed */
+    color: #f0f0f0;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 16px;
+    resize: none;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+#markdown-input:focus {
+    outline: none;
+}
+
+/* Output Panel Styling */
+#html-output {
+    padding: 2rem;
+    overflow-y: auto;
+    line-height: 1.7;
+    height: 100%;
+}
+
+/* ==== NEW: STYLES FOR MORE MARKDOWN ELEMENTS ==== */
+.output-panel a {
+    color: #61dafb;
+    text-decoration: none;
+}
+.output-panel a:hover {
+    text-decoration: underline;
+}
+.output-panel blockquote {
+    border-left: 4px solid #4b5263;
+    padding-left: 1rem;
+    margin-left: 0;
+    color: #9a9a9a;
+}
+.output-panel code {
+    background-color: #2c2c34;
+    padding: 0.2rem 0.4rem;
+    border-radius: 3px;
+    font-family: 'Roboto Mono', monospace;
+}
+.output-panel hr {
+    border: 0;
+    border-top: 1px solid #4b5263;
+    margin: 2rem 0;
+}
+.output-panel del {
+    text-decoration: line-through;
+}
+
+
+#html-output h1, #html-output h2, #html-output h3 {
+    border-bottom: 1px solid #4b5263;
+    padding-bottom: 0.5rem;
+    margin-top: 1.5rem;
+    color: #61dafb;
+}
+
+#html-output p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+#html-output strong {
+    color: #bb86fc;
+}
+
+#html-output em {
+    color: #03dac6;
+    font-style: italic;
+}
+
+#html-output ul, #html-output ol {
+    padding-left: 2rem;
+}

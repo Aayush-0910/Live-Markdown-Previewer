@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Previewer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital@0;1&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="input-panel">
+            <div class="panel-header">
+                <span>MARKDOWN</span>
+                <button id="copy-html-btn">Copy HTML</button>
+            </div>
+            <textarea id="markdown-input" spellcheck="false"></textarea>
+        </div>
+        <div class="output-panel">
+            <div class="panel-header">
+                <span>PREVIEW</span>
+                <span id="copy-notification" class="notification">Copied!</span>
+            </div>
+            <div id="html-output"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
